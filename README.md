@@ -2,7 +2,7 @@
 
 A to-do list, reminders and alarms in one Android app. *Attavanai* (அட்டவணை) means "schedule" in Tamil.
 
-**[Download the latest version](../../releases/latest)**
+**[Download Attavanai for Android](../../releases/latest/download/attavanai.apk)** · [What changed](../../releases/latest)
 
 This is an early test version.
 
@@ -23,7 +23,7 @@ This is an early test version.
 
 You need Android 8 or newer. There is no iPhone version.
 
-1. On your phone, open the [latest release](../../releases/latest) and download `attavanai.apk`.
+1. On your phone, [download `attavanai.apk`](../../releases/latest/download/attavanai.apk).
 2. Open the downloaded file.
 3. If Android asks, allow your browser to install apps. You can switch this off again afterwards.
 4. Tap **Install**. If Play Protect offers to scan the app, let it.
