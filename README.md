@@ -9,14 +9,15 @@ This is an early test version.
 ## What it does
 
 - **Add tasks quickly.** Type them the way you say them, such as `gym 7am daily`.
-- **Notification or alarm.** A notification reminds you once. An alarm rings until you answer, with Done and Snooze 10 min.
+- **Notification or alarm.** A notification reminds you once, or again every 10, 30 or 60 minutes if you choose. An alarm rings until you answer, with Done and Snooze 10 min.
 - **Repeat** daily or on the days you pick, and change or skip a single day.
 - **Plan ahead.** Set a reminder or alarm for any future date.
 - **Today and Timeline.** See what is left today, or look at the days ahead.
+- **Missed tasks** come first, in red. Move them to today or tomorrow, or for a repeating task, remind in 1 hour or skip the day.
 - **Lists** such as Home, Work and Shopping, or your own.
 - **Swipe** right to mark a task done (right again to bring it back), left to delete it. You can undo.
 - **Home screen widget**, a Quick Settings tile and a quick-add shortcut.
-- **Day and night mode.**
+- **Settings** for day or night mode, what a missed task says, and repeat reminders.
 - **Backup** to a file, or automatically to your own Google Drive.
 
 ## Install
